@@ -13,7 +13,7 @@ app.use(bodyParser.json());
 
 // CORS Configuration - PERBAIKI BAGIAN INI
 const corsOptions = {
-    origin: ['http://localhost:63342', 'http://localhost:8080', 'http://127.0.0.1:63342'], // Tambahkan semua origin yang mungkin
+    origin: ['http://localhost:63342', 'http://localhost:8080', 'http://127.0.0.1:63342', 'http://127.0.0.1:5500'], // Tambahkan semua origin yang mungkin
     methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With'],
     credentials: true,
